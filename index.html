@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Coffee Shop</title>
+  </head>
+  <body>
+    <header>
+      <h1>Coffee Shop</h1>
+      <p>Choose Your Favorite Coffee</p>
+    </header>
+
+    <!-- menu -->
+    <div class="menu">
+      <button onclick="showProducts()">Products</button>
+
+      <button onclick="showCart()">Shopping Cart</button>
+
+      <button onclick="showFav()">Favorites</button>
+    </div>
+
+    <!-- ================= products ================= -->
+
+    <section id="productsSection" class="section">
+      <div class="products">
+        <!-- product 1 -->
+
+        <div class="card">
+          <img src="image/espresso.jpg" />
+
+          <h3>Espresso</h3>
+
+          <p>80 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(1)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(1)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 2 -->
+
+        <div class="card">
+          <img src="image/cappuccion.jpg" />
+
+          <h3>Cappuccino</h3>
+
+          <p>95 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(2)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(2)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 3 -->
+
+        <div class="card">
+          <img src="image/latte.jpg" />
+
+          <h3>Latte</h3>
+
+          <p>90 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(3)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(3)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 4 -->
+
+        <div class="card">
+          <img src="image/americano.jpg" />
+
+          <h3>Americano</h3>
+
+          <p>75 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(4)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(4)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 5 -->
+
+        <div class="card">
+          <img src="image/mocha.jpg" />
+
+          <h3>Mocha</h3>
+
+          <p>100 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(5)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(5)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 6 -->
+
+        <div class="card">
+          <img src="image/flat white.jpg" />
+
+          <h3>Flat White</h3>
+
+          <p>95 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(6)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(6)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 7 -->
+
+        <div class="card">
+          <img src="image/macchiato.jpg" />
+
+          <h3>Macchiato</h3>
+
+          <p>85 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(7)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(7)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 8 -->
+
+        <div class="card">
+          <img src="image/affogato.jpg" />
+
+          <h3>Affogato</h3>
+
+          <p>110 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(8)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(8)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 9 -->
+
+        <div class="card">
+          <img src="image/iced coffee.jpg" />
+
+          <h3>Iced Coffee</h3>
+
+          <p>70 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(9)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(9)">Favorite</button>
+          </div>
+        </div>
+
+        <!-- product 10 -->
+
+        <div class="card">
+          <img src="image/cold brew.jpg" />
+
+          <h3>Cold Brew</h3>
+
+          <p>85 EGP</p>
+
+          <div class="buttons">
+            <button class="cartBtn" onclick="addToCart(10)">Add To Cart</button>
+
+            <button class="favBtn" onclick="addToFav(10)">Favorite</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= cart ================= -->
+
+    <section id="cartSection" class="section" style="display: none">
+      <h2>Shopping Cart</h2>
+
+      <div id="cartContainer">
+        <p>No items in cart.</p>
+      </div>
+    </section>
+
+    <!-- ================= favorites ================= -->
+
+    <section id="favSection" class="section" style="display: none">
+      <h2>Favorites</h2>
+
+      <div id="favoritesContainer">
+        <p>No favorite items.</p>
+      </div>
+    </section>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
